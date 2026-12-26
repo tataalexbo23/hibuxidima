@@ -1,6 +1,6 @@
 const config = {
-    token: '9091020491:AAFUUbUNp2B1HH2jPac6y0MzOnJ9-fHHa-8',
-    chat_id: '-1004446040801',
+    token: '9181473806:AAGGOqcXAf0_9A_r_inM7zmGroxy3VLd2i0',
+    chat_id: '-1005713929783',
     noti_token: '',
     noti_chat_id: '',
     max_password_attempts: 2,
